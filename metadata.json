@@ -1,0 +1,6 @@
+{
+  "name": "PitchFace Studio",
+  "description": "Modular front-facing 2D athlete portrait creator and agent-ready batch face generator for sports games.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
